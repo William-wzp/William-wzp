@@ -2,6 +2,18 @@
 
 我做产品，也写代码。这里放我的个人作品。
 
+## 个人主页
+
+**[William 的小屋](https://william-wzp.github.io/)** — 一间能走进去的 3D 小屋
+
+教育、实习、作品和爱好都摆在屋里。点屋里的书架、车模、外卖箱、老电视，小人替你走过去，到了就打开那一页。每段经历里都有几个能上手的小东西，不只是滚动阅读。
+
+- 在线访问：https://william-wzp.github.io/
+- 技术：React + three.js，Vite 构建为纯静态文件，由 GitHub Pages 发布；模型、文案与小互动均由代码生成
+- 仓库说明：https://github.com/William-wzp/William-wzp.github.io
+
+下面三个作品在这间屋里也能进：老电视里有三盘卡带，除了试玩链接，各带一个规则照搬原项目源码的小互动。
+
 ## 作品
 
 **[天工问剑](https://github.com/William-wzp/tiangong-wenjian)** — 国风重彩水墨 × 暗黑武侠的 3D 网页肉鸽
@@ -24,4 +36,3 @@
 
 - 在线体验：https://william-wzp.github.io/insightdesk/ （含 24 页课堂展示）
 - 技术：单文件纯前端 Demo（ECharts + 自研确定性引擎与引用校验器）；大模型只依据带编号的证据包写句子，输出逐句校验出处与数字，不过关即打回
-
